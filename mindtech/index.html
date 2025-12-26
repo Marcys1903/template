@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJ Bermudo Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: '#64242F',
+            burgundy: '#B44446',
+            peach: '#FC8F8F',
+            grey: '#DFD9D8',
+          },
+          fontFamily: {
+            sans: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-burgundy text-grey font-sans">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-maroon text-grey shadow-lg sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- LOGO -->
+    <div class="flex items-center gap-3">
+      <span class="text-2xl font-extrabold tracking-tight">Portfolio: Bermudo</span>
+    </div>
+
+    <!-- DESKTOP MENU -->
+    <ul class="hidden md:flex items-center gap-6 text-sm font-semibold">
+      <li><a href="#home" class="hover:text-peach transition">Home</a></li>
+      <li><a href="#about" class="hover:text-peach transition">About</a></li>
+      <li><a href="#skills" class="hover:text-peach transition">Skills</a></li>
+      <li><a href="#gallery" class="hover:text-peach transition">Gallery</a></li>
+      <li><a href="#contact" class="hover:text-peach transition">Contact</a></li>
+      <li>
+        <a href="auth/login.html" class="border border-peach px-4 py-2 rounded text-peach hover:bg-peach hover:text-maroon transition">Sign In</a>
+      </li>
+      <li>
+        <a href="auth/register.html" class="bg-peach px-4 py-2 rounded text-maroon hover:bg-burgundy transition">Sign Up</a>
+      </li>
+    </ul>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button id="menuBtn" class="md:hidden text-grey text-3xl font-bold">☰</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="relative bg-gradient-to-br from-grey via-peach to-burgundy text-maroon py-36 text-center overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">
+      Hi, I'm AJ Bermudo.<br>
+      <span class="text-maroon">Web & Mobile Developer</span>
+    </h1>
+    <p class="text-maroon/90 max-w-3xl mx-auto mb-10 text-lg md:text-xl">
+      I build beautiful, functional websites and applications with modern technologies. Passionate about creating intuitive digital experiences.
+    </p>
+    <div class="flex justify-center gap-6 flex-wrap">
+      <a href="#contact" class="bg-maroon hover:bg-burgundy text-grey px-8 py-3 rounded-lg font-bold transition shadow-lg">
+        Hire Me
+      </a>
+      <a href="#skills" class="border border-maroon hover:bg-maroon hover:text-grey text-maroon px-8 py-3 rounded-lg font-bold transition shadow-lg">
+        My Skills
+      </a>
+    </div>
+  </div>
+
+  <!-- Decorative shapes -->
+  <div class="absolute -bottom-20 -left-20 w-96 h-96 bg-peach opacity-20 rounded-full blur-3xl"></div>
+  <div class="absolute -top-20 -right-20 w-72 h-72 bg-burgundy opacity-20 rounded-full blur-2xl"></div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-24 bg-grey text-maroon">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-3xl md:text-4xl font-extrabold mb-6">About Me</h2>
+    <p class="text-maroon/90 text-lg md:text-xl">
+      I am a passionate developer with experience in web and mobile applications. I focus on building scalable, user-friendly solutions and delivering high-quality digital products.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="py-24 bg-maroon text-grey">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">My Skills</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <div class="bg-grey p-6 rounded-xl border-l-4 border-burgundy shadow-lg hover:scale-105 transition-transform duration-300">
+        <h3 class="font-bold text-2xl mb-2 text-maroon">Web Development</h3>
+        <p class="text-maroon/80">HTML, CSS, JavaScript, TailwindCSS</p>
+      </div>
+      <div class="bg-grey p-6 rounded-xl border-l-4 border-burgundy shadow-lg hover:scale-105 transition-transform duration-300">
+        <h3 class="font-bold text-2xl mb-2 text-maroon">Mobile Apps</h3>
+        <p class="text-maroon/80">Flutter, React Native</p>
+      </div>
+      <div class="bg-grey p-6 rounded-xl border-l-4 border-burgundy shadow-lg hover:scale-105 transition-transform duration-300">
+        <h3 class="font-bold text-2xl mb-2 text-maroon">Backend & APIs</h3>
+        <p class="text-maroon/80">Node.js, PHP, MySQL</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="py-24 bg-grey text-maroon">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12">Gallery</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="bg-peach h-48 rounded-lg shadow-lg flex items-center justify-center font-bold text-maroon">Project 1</div>
+      <div class="bg-peach h-48 rounded-lg shadow-lg flex items-center justify-center font-bold text-maroon">Project 2</div>
+      <div class="bg-peach h-48 rounded-lg shadow-lg flex items-center justify-center font-bold text-maroon">Project 3</div>
+      <div class="bg-peach h-48 rounded-lg shadow-lg flex items-center justify-center font-bold text-maroon">Project 4</div>
+      <div class="bg-peach h-48 rounded-lg shadow-lg flex items-center justify-center font-bold text-maroon">Project 5</div>
+      <div class="bg-peach h-48 rounded-lg shadow-lg flex items-center justify-center font-bold text-maroon">Project 6</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-24 bg-burgundy text-grey">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-8">Contact Me</h2>
+
+    <form class="grid gap-6">
+      <input class="w-full p-4 bg-grey text-maroon border border-maroon rounded-lg placeholder-maroon focus:ring-2 focus:ring-burgundy focus:outline-none" placeholder="Your Name">
+      <input class="w-full p-4 bg-grey text-maroon border border-maroon rounded-lg placeholder-maroon focus:ring-2 focus:ring-burgundy focus:outline-none" placeholder="Your Email">
+      <textarea rows="4" class="w-full p-4 bg-grey text-maroon border border-maroon rounded-lg placeholder-maroon focus:ring-2 focus:ring-burgundy focus:outline-none" placeholder="Your Message"></textarea>
+      <button class="bg-peach py-3 rounded-lg font-bold text-maroon hover:bg-burgundy hover:text-grey transition shadow-lg">
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-maroon border-t border-burgundy py-6 text-center text-sm text-grey">
+  © 2025 AJ Bermudo. All Rights Reserved.
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+</body>
+</html>
